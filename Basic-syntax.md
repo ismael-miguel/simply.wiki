@@ -1,9 +1,7 @@
-# Basic syntax
-
 The syntax is pretty easy to follow.<br>
 Just write what you want in plain English.
 
-## Example
+# Example
 ```
 Create a variable called $foo and set the value to "bar".
 Show the contents of $foo.

@@ -131,6 +131,7 @@ Echo &doc(&doc).
 ```
 
 ## Anonymous (lambda) functions
+<sub>Keywords: `anon`, `anonymous`, `fn`, `lambda`</sub>
 
 An anonymous function is a sub-set of a function, in the sense that it doesn't have any name.
 
@@ -139,8 +140,8 @@ Regardless, they are still functions and can be passed and executed normally.
 ### Example
 
 ```
-Show the result of calling the anonymous function() => 0.
+Show the result of calling the anonymous function()
+Begin
+ Return the value 0.
+End.
 ```
-
-This should output the value `0`.<br>
-This will be discussed later on.

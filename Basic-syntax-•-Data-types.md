@@ -42,7 +42,10 @@ This is a syntax error, and the compilation of the code will stop.
 # String
 
 A string is a set of characters.<br>
-It is defined by having any number of character between double quotes (`"`).<br>
+It is defined by having any number of character between double quotes (`"`).
+
+Individual characters can be accessed, like an array.<br>
+This will be explained below.
 
 ## Examples
 Contrary to a character, strings can have any length.
@@ -113,6 +116,31 @@ You can even put variables and constants into the array.
 [null, true, false, 'A', "Hello, World!", 42.0, 0xFF, -69, 1e5]
 ```
 
+## Accessing array values
+
+To access an Array value, you can simply open and close square brackets after the variable or constant.<br>
+That value, between square brackets is known as the key.
+
+The key can be a string, a character, a number, a variable or a constant.
+
+Alternatively, you can use the much terse syntax with `->` or `::`, that only allows you to use words and letters for the keys.
+
+### Example
+
+All the lines below do exactly the same thing.
+
+```
+$foo["bar"]
+$foo->bar
+$foo::bar
+```
+
+You can also chain keys, to access values deeper in the array.
+
+```
+$foo->bar->faz->fizz->buzz->cookie
+$never["gonna"]["give"]["you"]["up"]
+```
 
 
 # Function

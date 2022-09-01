@@ -8,5 +8,7 @@
     * [Defining variables and constants](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-variables-and-constants)
     * [Modifying variables](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Modifying-variables)
     * [Defining functions](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-functions)
+* [Execution flow control](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control)
+    * [Conditional blocks](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks)
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

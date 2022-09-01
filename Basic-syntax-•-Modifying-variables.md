@@ -1,4 +1,4 @@
-<sub>Keywords: `=`, `assign`, `give`, `set`</sub>
+<sub>Keywords: `:=`, `=`, `assign`, `give`, `set`</sub>
 
 You can assign a new value by saying it in plain English.
 

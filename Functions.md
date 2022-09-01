@@ -1,0 +1,1 @@
+This topic will describe the multiple types of functions that exists.

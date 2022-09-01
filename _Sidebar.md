@@ -3,3 +3,5 @@
     * [Comments](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Comments)
     * [Data types](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Data-types)
     * [Variables and constants](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Variables-and-constants)
+* [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
+    * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

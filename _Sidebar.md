@@ -10,5 +10,8 @@
     * [Defining functions](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-functions)
 * Execution flow control
     * [Conditional blocks](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks)
+        * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
+        * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)
+        * [Else block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#else-block)
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

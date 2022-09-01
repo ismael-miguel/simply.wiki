@@ -152,24 +152,8 @@ They are distinguished by starting with `&` and then a name.
 These can also be given to variables as well.
 
 ## Example
-The execution of functions will be discussed later on.
+The execution and definition of functions will be discussed later on.
 
 ```
 Echo &doc(&doc).
-```
-
-## Anonymous (lambda) functions
-<sub>Keywords: `anon`, `anonymous`, `fn`, `lambda`</sub>
-
-An anonymous function is a sub-set of a function, in the sense that it doesn't have any name.
-
-Regardless, they are still functions and can be passed and executed normally.
-
-### Example
-
-```
-Show the result of calling the anonymous function()
-Begin
- Return the value 0.
-End.
 ```

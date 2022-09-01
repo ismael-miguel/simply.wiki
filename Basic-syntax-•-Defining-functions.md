@@ -6,6 +6,29 @@ To create a function, you will need to use one of the keywords, like the followi
 Define a function called &foo()
 ```
 
+# Allowed names
+
+Any name starting with an underscore (`_`) or a letter from the English alphabet is an acceptable name.
+
+The name must be unique, and can't be the name of a predefined function.
+
+## Invalid names
+
+```
+&:cookie: // Doesn't start with _ or a letter
+&3d_printer // Doesn't start with _ or a letter
+&000000000 // Doesn't start with _ or a letter
+&💩💩💩💩 // No emojis
+&iff // This function already exists
+```
+
+## Valid names
+
+```
+&THIS_IS_A_VALID_NAME
+&_
+&dump // The !FN["dump"] function is special
+```
 
 
 # Defining Arguments

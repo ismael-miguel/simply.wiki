@@ -27,3 +27,8 @@
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
     * [Miscellaneous](https://github.com/ismael-miguel/simply/wiki/Functions-•-Miscellaneous)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)
+
+Modules
+* [Canvas module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Canvas)
+* [Table module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Table)
+* [Regex module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex)

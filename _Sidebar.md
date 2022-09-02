@@ -25,4 +25,5 @@
     * [Continue](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Loop-control#continue)
     * [Break](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Loop-control#break)
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
+    * [Miscellaneous](https://github.com/ismael-miguel/simply/wiki/Functions-•-Miscellaneous)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

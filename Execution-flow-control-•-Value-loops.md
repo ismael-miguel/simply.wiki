@@ -107,3 +107,42 @@ each $i in [0, 2, 4, 6, 8, 10] {
 	echo $i, !EOL;
 }
 ```
+
+
+
+# The `$loop` variable
+
+This variable will automatically be created for each loop.
+
+All the keys and values in the `$loop` variable.
+				
+
+## `$loop["first"]`
+
+Will be `true` if it is the **first** iteration.
+
+Otherwise, it will be `false`.
+
+
+## `$loop["last"]`
+
+Will be `true` if it is the **last** iteration.
+
+Otherwise, it will be `false`.
+
+
+## `$loop["index"]`
+
+Contains the current index.
+
+On the For loop, it will be the 0-based index of the iteration.
+
+
+## `$loop["value"]`
+
+Contains the current value for the iteration.
+
+
+## `$loop["length"]`
+
+Contains the number of iteration that could occur.

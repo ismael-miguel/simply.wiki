@@ -7,7 +7,7 @@ You can read about how to define functions in "[Basic syntax • Defining functi
 
 
 
-# Miscellaneous
+# [Miscellaneous](https://github.com/ismael-miguel/simply/wiki/Functions-•-Miscellaneous)
 
 These functions don't have a single category that defines them.
 

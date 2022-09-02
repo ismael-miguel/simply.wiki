@@ -22,7 +22,7 @@ Call the function !FN["dump"](!EOL).
 
 Applies a format string, returning the result.
 
-This applies the format specifications of the (PHP function `sprintf()`)[https://www.php.net/manual/en/function.sprintf.php].
+This applies the format specifications of the [PHP function `sprintf()`](https://www.php.net/manual/en/function.sprintf.php).
 
 ## Example
 

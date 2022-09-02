@@ -15,7 +15,7 @@ With those matches, it is possible to manipulate or extract portions of the stri
 Regular expressions are kinda standard, and there's lots of tutorials on how to use them.<br>
 You can check the [RegExp Guide page, in MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp).
 
-In this implementation, it uses the JavaScript's `RegExp`[^RegExp] engine.<br>
+In this implementation, it uses the JavaScript's `RegExp` engine.<br>
 You can read about it in the [RegExp page, in MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp).
 
 

@@ -16,6 +16,11 @@ Does NOT work for functions created in the code.
 - `$name` - String with the function name.
 
 
+## Returns
+
+- Any value, or `null`.
+
+
 ## Example
 
 Will display `helloworld`.
@@ -37,6 +42,11 @@ Does NOT work for functions created in the code.
 
 - `$name` - String with the function name.
 - `$arguments` - Array with the arguments.
+
+
+## Returns
+
+- Any value, or `null`.
 
 
 ## Example
@@ -62,6 +72,12 @@ If the `$value` is a function, and `$no_header` isn't true, it will show an head
 - `$no_header` - Defines if it is to show or not the header.
 
 
+## Returns
+
+- `string` - The documentation string for the `$value`.
+- `null` - If there's no documentation string available.
+
+
 ## Example
 
 Will display the document string for `&doc`.
@@ -82,6 +98,10 @@ Empty values are `null`, empty strings (`""`), empty characters (`''`) and empty
 ## Arguments
 
 - `$value` - The value to check.
+
+## Returns
+
+- `boolean` - `true` if the `$value` is empty, `false` otherwise.
 
 
 ## Example
@@ -110,6 +130,11 @@ Alternatively, check if the function is `null`.
 - `$name` - The name of the function to check.
 
 
+## Returns
+
+- `boolean` - `true` if the `$name` exists, `false` otherwise.
+
+
 ## Example
 
 Will display `Yup, that name can't be used!`, because `"func_exists"` is the name of a function that exists.
@@ -135,10 +160,72 @@ If the `$condition` is `true`, returns `$true_value`, otherwise returns `$false_
 - `$false_value` - The value to return, if the `$condition` is `false`.
 
 
+## Returns
+
+- `$true_value` - if the `$condition` is `true`.
+- `$false_value` - if the `$condition` is `false`.
+
+
 ## Example
 
 Will display `Yup, it's true!`.
 
 ```
 Show the result of calling &iff(true, "Yup, it's true!", "No, it's false...").
+```
+
+
+
+# `&json_decode($string)`
+
+Parses the `$string` as JSON, returning the resulting value.
+
+
+## Arguments
+
+- `$string` - The JSON string.
+
+
+## Returns
+
+- Any value that was parsed.
+
+
+## Example
+
+The `$array` will be set to `[1, 2, 3, 4, 5]`.
+
+```
+Set $array to the result of calling &json_decode("[1, 2, 3, 4, 5]").
+```
+
+
+
+# `&json_encode($value, $spaces)`
+
+Turns the `$value` into a JSON string.
+
+Optionally, accepts a value into the `$spaces` argument, which will be used to indent the resulting JSON.
+
+
+## Arguments
+
+- `$value` - The value to encode.
+- `$spaces` - It accepts the following values:
+    - A `number` between `0` and `10`, which will be used as the number of spaces.
+	- A `character`, which will be used as the character to indent.
+	- A `string`, in which the first 10 characters will be used as the characters to indent.
+
+
+## Returns
+
+- The encoded `string`.
+
+
+## Example
+
+Will display `[1, 2, 3, 4, 5]`.
+
+```
+Show the result of calling &json_encode([1, 2, 3, 4, 5]).
 ```

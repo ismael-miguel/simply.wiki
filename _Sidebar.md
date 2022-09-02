@@ -13,5 +13,8 @@
         * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
         * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)
         * [Else block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#else-block)
+    * [Value loops](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops)
+        * [For loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#for-loop)
+        * [Foreach loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#foreach-loop)
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

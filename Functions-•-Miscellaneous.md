@@ -229,3 +229,59 @@ Will display `[1, 2, 3, 4, 5]`.
 ```
 Show the result of calling &json_encode([1, 2, 3, 4, 5]).
 ```
+
+
+
+# `&len($value)`
+
+Calculates the number of elements in `$value`.
+
+
+## Arguments
+
+- `$value` - The value to get the length of.
+
+
+## Returns
+
+- `0` or `1` - If `$value` is a `character`.
+- A positive `number`, for `array` and `string`.
+- `null` - If `$value` isn't a supported type.
+
+
+## Example
+
+Will display `5`.
+
+```
+Show the result of calling &len([1, 2, 3, 4, 5]).
+```
+
+
+
+# `&random_bytes($length, $use_crypto)`
+
+Generates an `array` of size `$length` (from `1` to `65536`), filled with random bytes.
+
+If `$use_crypto` is set to `true`, then the function will attempt to use a crypto API.
+
+
+## Arguments
+
+- `$length` - The length, from `1` to `65536`.
+- `$use_crypto` - A `boolean` to indicate to use the a crypto API.
+
+
+## Returns
+
+- `null` - If `$length` is invalid or `$use_crypto` is set and there isn't an available crypto API.
+- `array` - Containing all the bytes requested.
+
+
+## Example
+
+The variable `$array` should have a random array with 10 random bytes, E.g.: `[167, 147, 44, 106, 206, 150, 92, 195, 251, 89]`.
+
+```
+Set $array to the result of calling &random_bytes(10).
+```

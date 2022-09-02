@@ -16,5 +16,6 @@
     * [Value loops](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops)
         * [For loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#for-loop)
         * [Foreach loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#foreach-loop)
+        * [The `$loop` variable](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#the-loop-variable)
 * [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)

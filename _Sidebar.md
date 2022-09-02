@@ -8,11 +8,11 @@
     * [Defining variables and constants](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-variables-and-constants)
     * [Modifying variables](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Modifying-variables)
     * [Defining functions](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-functions)
-* Conditional blocks
+* [Conditional blocks](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks)
     * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
     * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)
     * [Else block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#else-block)
-* Value loops
+* [Value loops](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops)
     * [For loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#for-loop)
     * [Foreach loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#foreach-loop)
     * [The `$loop` variable](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#the-loop-variable)

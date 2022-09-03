@@ -1,3 +1,5 @@
+# simply, the basics
+
 * [Home](https://github.com/ismael-miguel/simply/wiki/Home)
 * [Basic syntax](https://github.com/ismael-miguel/simply/wiki/Basic-syntax)
     * [Comments](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Comments)
@@ -28,7 +30,12 @@
     * [Miscellaneous](https://github.com/ismael-miguel/simply/wiki/Functions-•-Miscellaneous)
     * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)
 
-Modules
+# Modules
 * [Canvas module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Canvas)
 * [Table module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Table)
-* [Regex module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex)
+
+## [Regex module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex)
+
+* [Methods and properties](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Methods-and-properties)
+* [Error object](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Error-object)
+* [Regex object](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Regex-object)

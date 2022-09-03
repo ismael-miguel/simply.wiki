@@ -1,35 +1,44 @@
-# simply, the basics
+# [[Home]]
 
-* [[Home]]
-* [[Basic syntax]]
-    * [[Comments|Basic syntax • Comments]]
-    * [[Data types|Basic syntax • Data types]]
-    * [[Displaying values|Basic syntax • Displaying values]]
-    * [[Scopes|Basic syntax • Scopes]]
-    * [[Variables and constants|Basic syntax • Variables and constants]]
-    * [[Defining variables and constants|Basic syntax • Defining variables and constants]]
-    * [[Modifying variables|Basic syntax • Modifying variables]]
-    * [[Defining functions|Basic syntax • Defining functions]]
-    * [[Calling functions|Basic syntax • Calling functions]]
-* [[Conditional blocks|Execution flow control • Conditional blocks]]
-    * [[If Block|Execution flow control • Conditional blocks#if-block]]
-    * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
-    * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)
-    * [Else block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#else-block)
-* [Value loops](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops)
-    * [For loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#for-loop)
-    * [Foreach loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#foreach-loop)
-    * [The `$loop` variable](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Value-loops#the-loop-variable)
-* [Conditional loops](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-loops)
-    * [While loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-loops#while-loop)
-    * [Until loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-loops#until-loop)
-    * [Do ... loop](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-loops#do--loop)
-* [Loop control](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Loop-control)
-    * [Continue](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Loop-control#continue)
-    * [Break](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Loop-control#break)
-* [Functions](https://github.com/ismael-miguel/simply/wiki/Functions)
-    * [Miscellaneous](https://github.com/ismael-miguel/simply/wiki/Functions-•-Miscellaneous)
-    * [`!FN` or `!ENV` only](https://github.com/ismael-miguel/simply/wiki/Functions-•-!FN-or-!ENV-only)
+# [[Basic syntax]]
+* [[Comments|Basic syntax • Comments]]
+* [[Data types|Basic syntax • Data types]]
+* [[Displaying values|Basic syntax • Displaying values]]
+* [[Scopes|Basic syntax • Scopes]]
+* [[Variables and constants|Basic syntax • Variables and constants]]
+* [[Defining variables and constants|Basic syntax • Defining variables and constants]]
+* [[Modifying variables|Basic syntax • Modifying variables]]
+* [[Defining functions|Basic syntax • Defining functions]]
+* [[Calling functions|Basic syntax • Calling functions]]
+
+
+# Execution flow control
+
+## [[Conditional blocks|Execution flow control • Conditional blocks]]
+* [[If Block|Execution flow control • Conditional blocks#if-block]]
+* [[Unless Block|Execution flow control • Conditional blocks#unless-block]]
+* [[Else Block|Execution flow control • Conditional blocks#else-block]]
+
+## [[Value loops|Execution flow control • Value loops]]
+* [[For loops|Execution flow control • Value loops#for-loop]]
+* [[Foreach loops|Execution flow control • Value loops#foreach-loop]]
+* [[The $loop variable|Execution flow control • Value loops#the-loop-variable]]
+
+## [[Conditional loops|Execution flow control • Conditional loops]]
+* [[While loop|Execution flow control • Conditional loops#while-loop]]
+* [[Until loop|Execution flow control • Conditional loops#until-loop]]
+* [[Do ... loop|Execution flow control • Conditional loops#do--loop]]
+
+## [[Loop control|Execution flow control • Loop control]]
+* [[Continue|Execution flow control • Loop control#continue]]
+* [[Break|Execution flow control • Loop control#break]]
+
+
+# [[Functions]]
+* [[Miscellaneous|Functions • Miscellaneous]]
+* [[!FN or !ENV only|Functions • !FN or !ENV only]]
+
+<hr>
 
 # Modules
 * [Canvas module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Canvas)

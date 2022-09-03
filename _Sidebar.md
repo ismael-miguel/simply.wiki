@@ -11,7 +11,8 @@
     * [[Modifying variables|Basic syntax • Modifying variables]]
     * [[Defining functions|Basic syntax • Defining functions]]
     * [[Calling functions|Basic syntax • Calling functions]]
-* [Conditional blocks](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks)
+* [[Conditional blocks|Execution flow control • Conditional blocks]]
+    * [[If Block|Execution flow control • Conditional blocks#if-block]]
     * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
     * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)
     * [Else block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#else-block)

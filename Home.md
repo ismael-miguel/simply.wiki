@@ -1,4 +1,4 @@
-Welcome to the simply!
+Welcome to simply!
 
 # What is it?
 

@@ -65,6 +65,9 @@ Returns the documentation string for a function, if it exists, otherwise returns
 
 If the `$value` is a function, and `$no_header` isn't true, it will show an header like `Documentation for <func>:` with a newline.
 
+This works by checking if there's a `__doc__` attribute, with an array or a string.<br>
+The function automatically adds periods (when appropriate) and newlines.
+
 
 ## Arguments
 

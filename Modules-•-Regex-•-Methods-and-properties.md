@@ -10,16 +10,16 @@ Current version is `"1.0"`.
 
 
 
-# `create($regex, $flags)` method
+# `create($pattern, $flags)` method
 
-Returns a regex object or an error object.
+Returns a [[Regex object|Modules • Regex • Regex object]] or an [[Error object|Modules • Regex • Error object]].
 
 In case there's a syntax error, an error object will be returned, with the `error` property set to `true`.
 
 
 ## Example of success
 
-This returns a [[Error object|Modules • Regex • Error object]].
+This returns a [[Regex object|Modules • Regex • Regex object]].
 
 ```
 Set $regex to the result of calling !REGEX->create("^abc", 'i').
@@ -31,7 +31,7 @@ This value should be stored in a variable, for later use.
 
 ## Example of failure
 
-This returns an [[Regex object|Modules • Regex • Error object]].
+This returns an [[Error object|Modules • Regex • Error object]].
 
 ```
 Set $regex to the result of calling !REGEX->create(".\\^abc", 'i').

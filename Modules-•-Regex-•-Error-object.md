@@ -14,3 +14,11 @@ Usually should be [`"SyntaxError"`](https://developer.mozilla.org/en-US/docs/Web
 # `message` property
 
 Contains a simple message describing the error that occurred.
+
+# `pattern` property
+
+Contains the pattern passed to the `!REGEX->create( ... )` method.
+
+# `flags` property
+
+Contains the flags passed to the `!REGEX->create( ... )` method.

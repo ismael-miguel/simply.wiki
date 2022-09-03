@@ -19,7 +19,7 @@ In case there's a syntax error, an error object will be returned, with the `erro
 
 ## Example of success
 
-This returns a [[Regex object|Modules • Regex • Regex object].
+This returns a [[Regex object|Modules • Regex • Regex object]].
 
 ```
 Set $regex to the result of calling !REGEX->create("^abc", 'i').
@@ -31,7 +31,7 @@ This value should be stored in a variable, for later use.
 
 ## Example of failure
 
-This returns an [[Regex object|Modules • Regex • Error object].
+This returns an [[Regex object|Modules • Regex • Error object]].
 
 ```
 Set $regex to the result of calling !REGEX->create(".\\^abc", 'i').

@@ -41,11 +41,11 @@
 <hr>
 
 # Modules
+* [[What is a module?|Modules • What is a module?]]
 * [Canvas module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Canvas)
 * [Table module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Table)
 
-## [Regex module](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex)
-
-* [Methods and properties](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Methods-and-properties)
-* [Error object](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Error-object)
-* [Regex object](https://github.com/ismael-miguel/simply/wiki/Modules-•-Regex-•-Regex-object)
+## [[Regex module|Modules • Regex]]
+* [[Methods and properties|Modules • Regex • Methods and properties]]
+* [[Error object|Modules • Regex • Error object]]
+* [[Regex object|Modules • Regex • Regex object]]

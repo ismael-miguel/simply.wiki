@@ -3,14 +3,14 @@
 * [[Home]]
 * [[Basic syntax]]
     * [[Comments|Basic syntax • Comments]]
-    * [Data types](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Data-types)
-    * [Displaying values](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Displaying-values)
-    * [Scopes](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Scopes)
-    * [Variables and constants](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Variables-and-constants)
-    * [Defining variables and constants](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-variables-and-constants)
-    * [Modifying variables](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Modifying-variables)
-    * [Defining functions](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Defining-functions)
-    * [Calling functions](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Calling-functions)
+    * [[Data types|Basic syntax • Data types]]
+    * [[Displaying values|Basic syntax • Displaying values]]
+    * [[Scopes|Basic syntax • Scopes]]
+    * [[Variables and constants|Basic syntax • Variables and constants]]
+    * [[Defining variables and constants|Basic syntax • Defining variables and constants]]
+    * [[Modifying variables|Basic syntax • Modifying variables]]
+    * [[Defining functions|Basic syntax • Defining functions]]
+    * [[Calling functions|Basic syntax • Calling functions]]
 * [Conditional blocks](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks)
     * [If Block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#if-block)
     * [Unless block](https://github.com/ismael-miguel/simply/wiki/Execution-flow-control-•-Conditional-blocks#unless-block)

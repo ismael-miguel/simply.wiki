@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Basic syntax]]
-    * [Comments](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Comments)
+    * [[Comments|Basic syntax • Comments]]
     * [Data types](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Data-types)
     * [Displaying values](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Displaying-values)
     * [Scopes](https://github.com/ismael-miguel/simply/wiki/Basic-syntax-•-Scopes)

@@ -2,14 +2,38 @@ Comments are used to write annotations about the code, to help to understand the
 
 This way, it indicates that what is in a comment isn't supposed to be read as code.
 
-There's 2 ways to write comments:
 
-- `// Single line comments`
-- `/* Multi-line comments */`
+
+# Single line
+
+A single line comment starts with `//` and goes to the end of the line.
+
+**EVERYTHING** after `//` is part of the comment.
+
+## Example:
+
+```
+// Single line comment
+```
+
+
+
+# Multiple lines
+
+A comment for multiple lines starts with `/*` and ends with `*/`.
+
+
+## Example
+
+```
+/*
+	Multi-line comment
+*/
+```
+
+
 
 # Important
-
-**Everything** after the `//` in a single-line comment will be part of the comment.
 
 Comments aren't allowed everywhere.<br>
 You should keep them on their own lines, when possible.

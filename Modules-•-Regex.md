@@ -20,7 +20,7 @@ You can read about it in the [RegExp page, in MDN Web Docs](https://developer.mo
 
 
 
-# How to test them?
+# How to test a regular expression?
 
 There are multiple places where you can test them:
  - regular expressions 101 (aka: Regex101) - https://regex101.com/

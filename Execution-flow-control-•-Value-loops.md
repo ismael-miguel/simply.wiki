@@ -133,9 +133,16 @@ Otherwise, it will be `false`.
 
 ## `$loop["index"]`
 
-Contains the current index.
+Contains the current index.<br>
+This value goes from `0` until `length-1`.
 
-On the For loop, it will be the 0-based index of the iteration.
+
+## `$loop["key"]`
+
+Contains the current key.<br>
+It will have the same value as the `$key` variable.
+
+For foreach loops, this value may be different than the index.
 
 
 ## `$loop["value"]`
